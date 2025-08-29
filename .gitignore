@@ -29,4 +29,4 @@ __pycache__/
 # Coverage reports
 .coverage
 lua_coverage.json
-tests/lua_coverage.lua
+tests/lua_coverage.luawiki/
