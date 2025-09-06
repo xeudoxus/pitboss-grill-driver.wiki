@@ -210,7 +210,7 @@ If you're building the driver from source code, you'll need additional tools:
 3. **Update your personal SmartThings IDs** in `local-config.json`
 4. **Build and deploy**: `.\build.ps1`
 
-For detailed development instructions, see the main [README](https://github.com/xeudoxus/pitboss-grill-driver/blob/main/README.md#development--building).
+For detailed development instructions, see the main [README](https://github.com/xeudoxus/pitboss-grill-driver/blob/main/README.md#-development--building).
 
 ---
 

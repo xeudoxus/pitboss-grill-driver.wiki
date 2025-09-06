@@ -36,4 +36,4 @@ Panic safety, adaptive polling, virtual device layer, and encrypted RPC are acti
 
 **Unofficial Third-Party Software:** This driver is not endorsed by or affiliated with Pit Boss®, Dansons Inc., SmartThings®, or Samsung®. All trademarks are property of their respective owners.
 
-**Use at Your Own Risk:** No warranty provided. Always follow manufacturer safety guidelines. See the main [README Legal Disclaimer](https://github.com/xeudoxus/pitboss-grill-driver/blob/main/README.md#legal-disclaimer--trademarks) for complete terms.
+**Use at Your Own Risk:** No warranty provided. Always follow manufacturer safety guidelines. See the main [README Legal Disclaimer](https://github.com/xeudoxus/pitboss-grill-driver?tab=readme-ov-file#%EF%B8%8F-legal-disclaimer--trademarks) for complete terms.
